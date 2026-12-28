@@ -222,6 +222,16 @@ input:focus-visible+.opcao{outline:3px solid #fff;outline-offset:3px} .opcoes la
 .politica h2{font-size:var(--t3b);line-height:1.25} .politica p,.politica li{max-width:62ch;color:var(--tinta-2);line-height:1.6} .politica p+p,.politica li+li{margin-top:var(--e4)} .politica a{color:var(--mar);font-weight:600;overflow-wrap:anywhere}
 @media(max-width:62rem){.politica section{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:26rem){.ordem{flex-wrap:nowrap} .ordem button{padding-inline:var(--e3);font-size:var(--t5)}}
+/* troca de língua: por extenso no computador, sigla no celular, sempre fora do menu */
+.lingua{display:inline-flex;align-items:center;gap:.4375rem;flex:none;min-height:2.75rem;padding-inline:.875rem 1rem;border-radius:var(--pilula);font-size:var(--t5);font-weight:600;line-height:1;text-decoration:none;box-shadow:inset 0 0 0 1.5px var(--linha);transition:background .2s,box-shadow .2s} .lingua svg{width:1.125rem;height:1.125rem} .lingua .cu{display:none}
+.topo nav{margin-left:auto}
+@media(hover:hover){.lingua:hover{background:#fff;box-shadow:inset 0 0 0 1.5px var(--tinta)}}
+@media(max-width:44rem){.topo nav{margin-left:0} .abrir{order:2} .lingua{order:1;margin-left:auto;padding-inline:.6875rem .8125rem} .lingua .ex{display:none} .lingua .cu{display:inline}}
+/* valor em dólar, só na página em inglês */
+td .us{color:var(--tinta-2);font-weight:400} .preco .us{margin:.125rem 0 0!important;color:var(--tinta-2)} .talao .preco .us{color:var(--ts)}
+@media(min-width:44.01rem) and (max-width:56.5rem){.topo .dentro{gap:1rem} .topo nav{gap:1rem} .topo nav a{font-size:var(--t5)} .lingua{padding-inline:.6875rem .8125rem} .lingua .ex{display:none} .lingua .cu{display:inline}}
+@media(max-width:22rem){.lingua{padding-inline:.5625rem} .lingua svg{display:none}}
+@container (min-width:20.91rem) and (max-width:35.99rem){html[lang=en] .vl{flex-wrap:nowrap} html[lang=en] .cartao .preco small{white-space:normal}}
 </style>
 </head>
 <body>
@@ -230,6 +240,7 @@ input:focus-visible+.opcao{outline:3px solid #fff;outline-offset:3px} .opcoes la
   <a class="marca" href="./#inicio"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="16" r="16" fill="#1746e0"/><path d="M7.5 18.5a8.5 8.5 0 0 1 17 0z" fill="#ffc629"/><path d="M7.5 22.5h17" stroke="#fff" stroke-width="2" stroke-linecap="round"/></svg>Passeios no Ceará</a>
   <button class="abrir" type="button" aria-expanded="false" aria-controls="menu"><span class="so-leitor">Menu</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16"/><path d="M4 16h16"/></svg></button>
   <nav id="menu" aria-label="Principal"><a href="./#passeios">Passeios</a><a href="./#comparar">Comparar</a><a href="./#ficar">Jericoacoara</a><a href="./#duvidas">Dúvidas</a></nav>
+  <a class="lingua" href="en/privacy.html" lang="en" hreflang="en" aria-label="English version (EN)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.600 2.600 3.800 5.700 3.800 9s-1.200 6.400-3.800 9c-2.600-2.600-3.800-5.700-3.800-9s1.200-6.400 3.800-9Z"/></svg><span class="ex">English</span><span class="cu">EN</span></a>
 </div></header>
 
 <main id="texto">
