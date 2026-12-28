@@ -18,9 +18,9 @@
   /* letra: todo título é redondo (--titulo); todo texto, preço e botão usa --letra: 400 para ler, 600 para clicar e para os fatos, 700 para valores. */
   --titulo:"Montserrat Alternates","Avenir Next","Trebuchet MS",sans-serif; --peso:800; --solta:-.03em;
   --letra:"Inter",system-ui,sans-serif;
-  --t1:min(10.2vw,max(2.6rem,1.15rem + 3.9vw)); --t2:clamp(1.75rem,1.35rem + 1.8vw,2.875rem); --valor:2.25rem; --t3:1.375rem; --t4:1.125rem; --t5:1rem; --t6:.875rem; --t3b:clamp(1.375rem,1.1rem + .55vw,1.625rem);
+  --t1:clamp(2.125rem,1.25rem + 3.2vw,3.5rem); --t2:clamp(1.5rem,1.25rem + 1vw,2rem); --valor:1.5rem; --t3:1.125rem; --t4:1rem; --t5:.9375rem; --t6:.875rem; --t3b:1.25rem;
   /* espaço */
-  --e1:.25rem; --e2:.5rem; --e3:.75rem; --e4:1rem; --e5:1.5rem; --e6:2rem; --e7:3rem; --bloco:clamp(3.5rem,5.5vw,5.5rem); --e8:clamp(5.5rem,4rem + 5vw,9rem);
+  --e1:.25rem; --e2:.5rem; --e3:.75rem; --e4:1rem; --e5:1.5rem; --e6:2rem; --e7:3rem; --bloco:clamp(3rem,4.5vw,4.25rem); --e8:clamp(4rem,3rem + 3.5vw,6.5rem);
   --lado:clamp(1.375rem,5.5vw,5rem); --largura:86rem; --raio:1.75rem; --pilula:99rem; --topo:5.5rem;
   --curva:cubic-bezier(.2,.8,.2,1);
   --t:var(--tinta); --b:var(--tinta); --bt:#fff; --bh:var(--mar); --bht:#fff;
@@ -129,7 +129,7 @@ footer{font-size:var(--t5)} footer .dentro{padding-block:var(--e6) var(--e7)} .c
   .minis button:hover::before{opacity:1} .ordem button:not([aria-pressed=true]):hover{background:var(--linha)}
   .cartao:hover .foto>img{transform:scale(1.06)} .cartao:hover .onda{transform:scaleY(1.45)} .cartao:hover .botao{background:var(--bh);color:var(--bht)} tbody tr:hover>*{border-color:var(--sol)} tbody th a:hover{text-decoration:underline}
 }
-@media(min-width:62.01rem){:root{--t1:clamp(3rem,5.5vw - .2rem,4.45rem)}}
+@media(min-width:62.01rem){:root{--t1:clamp(2.5rem,4.2vw,3.5rem)}}
 @media(min-width:64.01rem){tbody th{white-space:nowrap}}
 @media(min-width:44.01rem) and (max-width:64rem){.cartao:nth-child(4n+3){--f:var(--mar);--t:#fff;--b:#fff;--bt:var(--tinta);--bh:var(--sol);--bht:var(--tinta)} .cartao:nth-child(4n){--f:var(--sol);--t:var(--tinta);--b:var(--tinta);--bt:#fff;--bh:#fff;--bht:var(--tinta)}}
 @media(max-width:64rem){
@@ -240,7 +240,7 @@ input:focus-visible+.opcao{outline:3px solid #fff;outline-offset:3px} .opcoes la
   <div class="dentro politica">
     <section><h2>Quem cuida deste site</h2><div><p>Julianne Holanda, de Fortaleza.</p><p>Contato: <!--contato--><a href="mailto:holanda.julianne@gmail.com">holanda.julianne@gmail.com</a><!--/contato--></p></div></section>
     <section><h2>Quando você visita</h2><ul><li>O site fica hospedado no GitHub, que registra o endereço IP de quem visita, por segurança.</li><li>As letras do site vêm do Google Fonts. Para enviá-las, o Google recebe o seu endereço IP.</li><li>Eu não tenho acesso a esses registros.</li></ul></section>
-    <section><h2>Quando você clica em “Ver na Civitatis”</h2><div><p>Você vai para o site da Civitatis, que tem as próprias regras de <a href="https://www.civitatis.com/br/privacidade/" target="_blank" rel="noopener">privacidade</a> e de <a href="https://www.civitatis.com/br/cookies/" target="_blank" rel="noopener">cookies</a>.</p><p>O link pode levar um código que mostra que você veio daqui. A Civitatis guarda essa informação em um cookie, no site dela, por 30 dias. É assim que posso receber uma comissão.</p><p>Seu nome, seus contatos e seu pagamento, você informa só para a Civitatis. Eles não passam por este site.</p></div></section>
+    <section><h2>Quando você clica em “Reservar”</h2><div><p>Você vai para o site da Civitatis, que tem as próprias regras de <a href="https://www.civitatis.com/br/privacidade/" target="_blank" rel="noopener">privacidade</a> e de <a href="https://www.civitatis.com/br/cookies/" target="_blank" rel="noopener">cookies</a>.</p><p>O link pode levar um código que mostra que você veio daqui. A Civitatis guarda essa informação em um cookie, no site dela, por 30 dias. É assim que posso receber uma comissão.</p><p>Seu nome, seus contatos e seu pagamento, você informa só para a Civitatis. Eles não passam por este site.</p></div></section>
     <section><h2>Seus direitos</h2><div><p>A Lei Geral de Proteção de Dados (LGPD) dá a você o direito de saber quais dados seus alguém tem, corrigir e pedir para apagar.</p><p>Se quiser falar sobre isso, escreva para <!--contato--><a href="mailto:holanda.julianne@gmail.com">holanda.julianne@gmail.com</a><!--/contato-->. Se você me escrever, uso o seu e-mail só para responder.</p><p>Atualizado em 28 de dezembro de 2026.</p></div></section>
   </div>
 </main>
