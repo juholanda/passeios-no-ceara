@@ -55,7 +55,7 @@ svg{flex:none;width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-
 .so-leitor{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap} .junto{white-space:nowrap}
 .pular{position:absolute;left:var(--lado);top:-6rem;z-index:20;background:var(--tinta);color:#fff;padding:var(--e3) var(--e5);border-radius:var(--pilula)} .pular:focus{top:var(--e4)}
 .dentro{max-width:var(--largura);margin-inline:auto;padding-inline:var(--lado)}
-.secao{padding-top:var(--e8);scroll-margin-top:calc(var(--e7)*-1)}
+.secao{padding-top:var(--e8);scroll-margin-top:calc(var(--e7)*-1)} .heroi+.secao{padding-top:var(--bloco);scroll-margin-top:0}
 .abre{margin-bottom:var(--e7)} .abre p{font-size:var(--t4);line-height:1.5;color:var(--tinta-2);max-width:50ch;margin-top:var(--e4)}
 .dupla{display:flex;align-items:flex-end;justify-content:space-between;gap:var(--e6)}
 
@@ -86,7 +86,7 @@ svg{flex:none;width:1.25rem;height:1.25rem;fill:none;stroke:currentColor;stroke-
 .minis .pausa{width:2.75rem} .pausa .p2,.parada .p1{display:none} .parada .p2{display:block}
 .legenda{margin-top:0} .legenda a{display:inline-flex;flex-wrap:wrap;gap:0 var(--e2);padding-block:var(--e1);text-decoration:none} .legenda b{font-weight:600;text-decoration:underline}
 
-.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--e6);padding-top:var(--e7);counter-reset:p}
+.passos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--e6);counter-reset:p}
 .passos li{position:relative;counter-increment:p;display:grid;align-content:start;gap:var(--e4);padding-right:var(--e5)}
 .passos li::before{content:counter(p);position:relative;z-index:1;display:grid;place-items:center;width:3.75rem;height:3.75rem;border-radius:50%;background:var(--sol);font:var(--peso) var(--t3)/1 var(--titulo)}
 .passos b{font:var(--peso) var(--t3)/1.2 var(--titulo);display:block;margin-bottom:var(--e2)} .passos span{display:block;color:var(--tinta-2)}
@@ -212,12 +212,6 @@ footer{font-size:var(--t5)} footer .dentro{padding-block:var(--e6) var(--e7)} .c
     <div class="dunas"><svg class="d1" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M-1230 76C-1081 76 -969 24 -820 24C-671 24 -559 76 -410 76C-261 76 -149 24 0 24C149 24 261 76 410 76C559 76 671 24 820 24C969 24 1081 76 1230 76C1379 76 1491 24 1640 24C1789 24 1901 76 2050 76C2199 76 2311 24 2460 24V221H-1230Z"/></svg><svg class="d2" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M-1110 108C-961 108 -849 60 -700 60C-551 60 -439 108 -290 108C-141 108 -29 60 120 60C269 60 381 108 530 108C679 108 791 60 940 60C1089 60 1201 108 1350 108C1499 108 1611 60 1760 60C1909 60 2021 108 2170 108C2319 108 2431 60 2580 60V221H-1110Z"/></svg><svg class="d3" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M-990 144C-841 144 -729 100 -580 100C-431 100 -319 144 -170 144C-21 144 91 100 240 100C389 100 501 144 650 144C799 144 911 100 1060 100C1209 100 1321 144 1470 144C1619 144 1731 100 1880 100C2029 100 2141 144 2290 144V221H-990Z"/></svg><svg class="d4" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true"><path d="M-870 194C-721 194 -609 158 -460 158C-311 158 -199 194 -50 194C99 194 211 158 360 158C509 158 621 194 770 194C919 194 1031 158 1180 158C1329 158 1441 194 1590 194C1739 194 1851 158 2000 158C2149 158 2261 194 2410 194V221H-870Z"/></svg></div>
   </section>
 
-  <ol class="dentro passos" aria-label="Como funciona">
-    <li><p><b>Escolha aqui</b><span>Compare preço, duração e nota.</span></p></li>
-    <li><p><b>Reserve na Civitatis</b><span>O site deles abre em outra aba. Lá você escolhe a data e paga.</span></p></li>
-    <li><p><b>Vá ao passeio</b><span>Na maioria dos passeios, buscam você em hotéis da orla.</span></p></li>
-  </ol>
-
   <section class="dentro secao" id="passeios">
     <div class="abre dupla">
       <div><h2>Escolha o seu passeio</h2><p>Preços e notas são da Civitatis, e o preço muda com a data. Se você reservar pelos botões desta página, posso receber uma comissão.</p></div>
@@ -291,6 +285,15 @@ footer{font-size:var(--t5)} footer .dentro{padding-block:var(--e6) var(--e7)} .c
         </div>
       </li>
     </ul>
+  </section>
+
+  <section class="dentro secao">
+    <div class="abre"><h2>Como reservar</h2></div>
+  <ol class="passos">
+    <li><p><b>Escolha aqui</b><span>Compare preço, duração e nota.</span></p></li>
+    <li><p><b>Reserve na Civitatis</b><span>O site deles abre em outra aba. Lá você escolhe a data e paga.</span></p></li>
+    <li><p><b>Vá ao passeio</b><span>Na maioria dos passeios, buscam você em hotéis da orla.</span></p></li>
+  </ol>
   </section>
 
   <section class="ajuda mar" id="ajuda">
